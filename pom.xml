@@ -12,7 +12,7 @@
 
 	<groupId>com.crudbase</groupId>
 	<artifactId>CRUDpersonas</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<name>CRUDpersonas</name>
 	<description>CRUD de personas con Spring Boot 4 y Swagger</description>
 
